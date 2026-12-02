@@ -7,7 +7,7 @@ Not legal advice: https://www.termsfeed.com/legal/disclaimer/
 License: CC BY-NC-SA 4.0
 -->
 
-# Data Processing Agreement
+# GDPR Data Processing Agreement
 
 This Data Processing Agreement (the "Agreement") is entered into on [DATE] (the "Effective Date") between:
 

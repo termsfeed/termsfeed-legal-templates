@@ -7,7 +7,7 @@ Not legal advice: https://www.termsfeed.com/legal/disclaimer/
 License: CC BY-NC-SA 4.0
 -->
 
-# Return & Refund Policy
+# Return and Refund Policy
 
 Our Return and Refund Policy was last updated [DATE]
 

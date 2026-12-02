@@ -7,7 +7,7 @@ Not legal advice: https://www.termsfeed.com/legal/disclaimer/
 License: CC BY-NC-SA 4.0
 -->
 
-# Terms of Service ("Terms")
+# Terms of Service
 
 Our Terms of Service were last updated on [DATE].
 

@@ -7,9 +7,7 @@ Not legal advice: https://www.termsfeed.com/legal/disclaimer/
 License: CC BY-NC-SA 4.0
 -->
 
-# [My Company]
-
-# GDPR Compliance Statement
+# GDPR Compliance Statement of [My Company]
 
 [My Company] (“we”, “us” or “our”) is committed to ensuring the security and protection of the personal information that we process, and to provide a compliant and consistent approach to data protection.
 

@@ -6,7 +6,7 @@ Not legal advice: https://www.termsfeed.com/legal/disclaimer/
 License: CC BY-NC-SA 4.0
 -->
 
-# End-User License Agreement ("Agreement")
+# End-User License Agreement (EULA)
 
 Last updated: [DATE]
 

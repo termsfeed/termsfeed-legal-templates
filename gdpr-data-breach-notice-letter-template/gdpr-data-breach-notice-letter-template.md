@@ -7,6 +7,8 @@ Not legal advice: https://www.termsfeed.com/legal/disclaimer/
 License: CC BY-NC-SA 4.0
 -->
 
+# GDPR Data Breach Notice Letter
+
 [My Company]
 
 [Additional Information]
@@ -17,9 +19,9 @@ License: CC BY-NC-SA 4.0
 
 [Country]
 
-## Subject: Notice of a personal data breach affecting your information
+**Subject: Notice of a personal data breach affecting your information**
 
-## [Customer Name],
+**[Customer Name],**
 
 At [My Company], we respect the privacy of your personal data. We are writing to let you know about a data security incident that involves the personal information you have with us.
 

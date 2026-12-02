@@ -7,7 +7,7 @@ Not legal advice: https://www.termsfeed.com/legal/disclaimer/
 License: CC BY-NC-SA 4.0
 -->
 
-# Service Level Agreement
+# Service Level Agreement (SLA)
 
 This Service Level Agreement was last updated on [DATE].
 

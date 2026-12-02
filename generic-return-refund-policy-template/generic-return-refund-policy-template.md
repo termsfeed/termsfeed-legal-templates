@@ -6,7 +6,7 @@ Not legal advice: https://www.termsfeed.com/legal/disclaimer/
 License: CC BY-NC-SA 4.0
 -->
 
-# Return & Refund Policy
+# Return and Refund Policy
 
 Thanks for shopping at [WEBSITE_NAME].
 

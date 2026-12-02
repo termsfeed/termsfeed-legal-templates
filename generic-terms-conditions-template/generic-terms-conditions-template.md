@@ -6,7 +6,7 @@ Not legal advice: https://www.termsfeed.com/legal/disclaimer/
 License: CC BY-NC-SA 4.0
 -->
 
-# Terms and Conditions ("Terms")
+# Terms and Conditions
 
 Last updated: [DATE]
 

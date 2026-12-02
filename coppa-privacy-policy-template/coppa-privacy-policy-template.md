@@ -7,7 +7,7 @@ Not legal advice: https://www.termsfeed.com/legal/disclaimer/
 License: CC BY-NC-SA 4.0
 -->
 
-# Privacy Policy
+# COPPA Privacy Policy
 
 Our Privacy Policy was last updated on [DATE].
 

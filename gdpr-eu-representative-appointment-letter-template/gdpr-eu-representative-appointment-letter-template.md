@@ -7,9 +7,7 @@ Not legal advice: https://www.termsfeed.com/legal/disclaimer/
 License: CC BY-NC-SA 4.0
 -->
 
-## Appointment of EU Representative
-
-## Letter
+# Appointment of EU Representative Letter
 
 [My Company, Details of My Company] (hereinafter referred to as the “Controller”) designates [Details of the EU Representative Name and Details], established in [EU Member State] (hereinafter referred to as the “EU Representative”), as its representative in the European Economic Area (EEA) pursuant to Article 27 of the GDPR. The EU Representative may be addressed by supervisory authorities and data subjects in addition to, or instead of, the Controller on all issues related to the processing of personal data covered by the GDPR.
 
