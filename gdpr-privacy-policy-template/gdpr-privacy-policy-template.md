@@ -26,7 +26,7 @@ The words of which the initial letter is capitalized have meanings defined under
 For the purposes of this Privacy Policy:
 
 - "**Account**" means a unique account created for You to access our Service or parts of our Service.
-- "**Company**" (referred to as either "the Company", "We", "Us" or "Our" in this Agreement) refers to [COMPANY_INFORMATION]<br><br>For the purpose of the GDPR, the Company is the Data Controller.
+- "**Company**" (referred to as either "the Company", "We", "Us" or "Our" in this Privacy Policy) refers to [COMPANY_INFORMATION]<br><br>For the purpose of the GDPR, the Company is the Data Controller.
 - "**Country**" refers to [COMPANY_COUNTRY].
 - "**Cookies**" are small files that are placed on Your computer, mobile device or any other device by a website, containing the details of Your browsing history on that website among its many uses.
 - "**Data Controller**", for the purposes of the GDPR (General Data Protection Regulation), refers to the Company as the legal person which alone or jointly with others determines the purposes and means of the processing of Personal Data.

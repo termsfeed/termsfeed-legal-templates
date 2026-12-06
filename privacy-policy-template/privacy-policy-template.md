@@ -27,7 +27,7 @@ For the purposes of this Privacy Policy:
 
 - "**Account**" means a unique account created for You to access our Service or parts of our Service.
 - "**Business**", for the purpose of the CCPA (California Consumer Privacy Act), refers to the Company as the legal entity that collects Consumers' personal information and determines the purposes and means of the processing of Consumers' personal information, or on behalf of which such information is collected and that alone, or jointly with others, determines the purposes and means of the processing of consumers' personal information, that does business in the State of California.
-- "**Company**" (referred to as either "the Company", "We", "Us" or "Our" in this Agreement) refers to [COMPANY_INFORMATION]<br><br>For the purpose of the GDPR, the Company is the Data Controller.
+- "**Company**" (referred to as either "the Company", "We", "Us" or "Our" in this Privacy Policy) refers to [COMPANY_INFORMATION]<br><br>For the purpose of the GDPR, the Company is the Data Controller.
 - "**Country**" refers to [COMPANY_COUNTRY].
 - "**Consumer**", for the purpose of the CCPA (California Consumer Privacy Act), means a natural person who is a California resident. A resident, as defined in the law, includes (1) every individual who is in the State of California for other than a temporary or transitory purpose, and (2) every individual who is domiciled in the State of California who is outside the State for a temporary or transitory purpose.
 - "**Cookies**" are small files that are placed on Your computer, mobile device or any other device by a website, containing the details of Your browsing history on that website among its many uses.
@@ -257,7 +257,7 @@ Under CCPA, personal information does not include:
 - Deidentified or aggregated consumer information
 - Information excluded from the CCPA's scope, such as:
 - Health or medical information covered by the Health Insurance Portability and Accountability Act of 1996 (HIPAA) and the California Confidentiality of Medical Information Act (CMIA) or clinical trial data
-- Personal Information covered by certain sector-specific privacy laws, including the Fair Credit Reporting Act (FRCA), the Gramm-Leach-Bliley Act (GLBA) or California Financial Information Privacy Act (FIPA), and the Driver's Privacy Protection Act of 1994
+- Personal Information covered by certain sector-specific privacy laws, including the Fair Credit Reporting Act (FCRA), the Gramm-Leach-Bliley Act (GLBA) or California Financial Information Privacy Act (FIPA), and the Driver's Privacy Protection Act of 1994
 
 ### Retention of Personal Information
 

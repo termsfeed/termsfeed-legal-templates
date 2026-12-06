@@ -26,7 +26,7 @@ The words of which the initial letter is capitalized have meanings defined under
 For the purposes of this Privacy Policy:
 
 - "**Account**" means a unique account created for You to access our Service or parts of our Service.
-- "**Company**" (referred to as either "the Company", "We", "Us" or "Our" in this Agreement) refers to [COMPANY_INFORMATION]
+- "**Company**" (referred to as either "the Company", "We", "Us" or "Our" in this Privacy Policy) refers to [COMPANY_INFORMATION]
 - "**Country**" refers to [COMPANY_COUNTRY].
 - "**Consumer**", for the purpose of the VCDPA (Virginia Consumer Data Protection Act), means a natural person who is a Virginia resident acting only in an individual or household context. It does not include a natural person acting in a commercial or employment context.
 - "**Controller**", for the purpose of the VCDPA, refers to the Company as the natural or legal person that, alone or jointly with others, determines the purpose and means of processing Personal Data.

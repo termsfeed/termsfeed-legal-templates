@@ -26,7 +26,7 @@ The words of which the initial letter is capitalized have meanings defined under
 For the purposes of this Privacy Policy:
 
 - "**Account**" means a unique account created for You to access our Service or parts of our Service.
-- "**Company**" (referred to as either "the Company", "We", "Us" or "Our" in this Agreement) refers to [COMPANY_INFORMATION]
+- "**Company**" (referred to as either "the Company", "We", "Us" or "Our" in this Privacy Policy) refers to [COMPANY_INFORMATION]
 - "**Country**" refers to [COMPANY_COUNTRY].
 - "**Consumer**", for the purpose of the CPA (Colorado Privacy Act), means an individual who is a Colorado resident acting only in an individual or household context. It does not include an individual acting in a commercial or employment context, as a job applicant, or as a beneficiary of someone acting in an employment context.
 - "**Controller**", for the purpose of the CPA, refers to the Company as the person that, alone or jointly with others, determines the purposes for and means of processing Personal Data.
